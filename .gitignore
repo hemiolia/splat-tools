@@ -1,0 +1,12 @@
+node_modules/
+/nxapi-src/
+.history/
+.DS_Store
+.env
+.env.*
+*.log
+*.sqlite*
+*.db*
+/data/
+/secrets/
+/spool/

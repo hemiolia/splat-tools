@@ -1,0 +1,35 @@
+{
+  "schema_version": 2,
+  "workspace_root_name": "splat-tools",
+  "repo_root": ".",
+  "devlog": "開発ログ.md",
+  "handover": "引き継ぎ書.md",
+  "tasks": "残タスク総覧.md",
+  "forbidden_duplicate_globs": [
+    "*開発ログ*",
+    "*引き継ぎ*",
+    "*引継*",
+    "*残タスク*"
+  ],
+  "allowed_non_ledger_globs": [
+    "**/解説_*_引き継ぎ表.tsv",
+    "**/*_引き継ぎ表.tsv",
+    "_tmp/**",
+    "**/_tmp/**"
+  ],
+  "readonly_archive_globs": [
+    "00_アーカイブ_歴史資産/**",
+    "repo/担当の作業場/**",
+    "repo/旧調査工程/**",
+    "repo/管理/セッション引継ぎ.md",
+    "担当の作業場/**",
+    "旧調査工程/**",
+    "管理/セッション引継ぎ.md"
+  ],
+  "archive_ignore_dirs": [
+    ".git",
+    ".history",
+    "node_modules",
+    "__pycache__"
+  ]
+}
