@@ -11,5 +11,8 @@
   "type": "commonjs",
   "dependencies": {
     "nxapi": "^1.6.1"
+  },
+  "overrides": {
+    "register-scheme": "0.0.2"
   }
 }
